@@ -51,4 +51,3 @@ The regression comparison uses a random split and same-day market features (incl
 - Himanshu Kumar
 - Ashish Pathania
 
-**Original Notebook:** [Kaggle – Stock Market Prediction](https://www.kaggle.com/code/ashishp001/fork-of-stock-market-predection)
