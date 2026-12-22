@@ -44,10 +44,5 @@ Open `stock_market_prediction.ipynb` and run the cells in order. The original no
 
 The regression comparison uses a random split and same-day market features (including percentage change); these can leak information about the close. The LSTM uses a chronological split but scales data before splitting and uses the test set for validation. A rigorous forecasting experiment should use past-only features, train-only scaling and separate validation/test periods. This is an educational experiment, not a validated trading system. Execution has not been verified because the dataset was not supplied.
 
-## Credits
 
-## Project Contributors
-
-- Himanshu Kumar
-- Ashish Pathania
 
