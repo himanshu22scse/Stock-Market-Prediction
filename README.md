@@ -46,4 +46,9 @@ The regression comparison uses a random split and same-day market features (incl
 
 ## Credits
 
-Original Kaggle notebook: [fork-of-stock-market-predection by ashishp001](https://www.kaggle.com/code/ashishp001/fork-of-stock-market-predection). Original source and recorded outputs are preserved. Dataset and notebook rights remain with their respective owners; confirm permissions before publishing. No new open-source license is asserted.
+## Project Contributors
+
+- Himanshu Kumar
+- Ashish Pathania
+
+**Original Notebook:** [Kaggle – Stock Market Prediction](https://www.kaggle.com/code/ashishp001/fork-of-stock-market-predection)
